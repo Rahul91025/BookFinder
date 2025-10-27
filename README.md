@@ -19,9 +19,9 @@ A React + TypeScript app that searches books by title using the Open Library Sea
 3. Open `http://localhost:5173` (or Vite-specified URL)
 
 ## Deploy
-- Copy the project to CodeSandbox or StackBlitz and run. Or deploy to Netlify/Vercel.
+- Copy the project  StackBlitz and run.
 
 ## Submission notes
-- Live demo: create a sandbox and paste the link in the form.
+- Live demo: create a StackBlitz and paste the link in the form.
 - Code: push to GitHub and share the repo link.
 - Candidate ID required: `Naukri1025`
